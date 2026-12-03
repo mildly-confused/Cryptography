@@ -10,17 +10,31 @@ public static void main (String[] args) {
     String input = collect.next();
 
 
-    String[] alpha = new String[26]; //array of length 26?
+    String[] lalpha = new String[26]; //array of length 26?
+    String[] ualpha = new String[26];
+    int[] shifts = new int[26];
 
-    String[] ininput = new String[input.length()];
+
+    String[] ininput = new String[input.length()]; //DO NOT ALTER THIS, this will be the orgiginal!!!
+    String[] changeArr = ininput;
     //assign input stuff??
-        int i=0;
 
  
-   for (int f = 0; f<=input.length(); f++) {
+   for (int f = 0; f<input.length(); f++) {
     ininput[f] = input.substring(f, f+1);
-    System.out.print(ininput[f]);
+    System.out.print(ininput[f]); // for testing, printing entire array
    }
+
+   System.out.println("Your encrypted message was: " + input);
+   
+   for (int i = 0; i<input.length(); i++) {
+        if (65<= ininput)
+   }
+
+
+
+
+
 //test
 }
 }
