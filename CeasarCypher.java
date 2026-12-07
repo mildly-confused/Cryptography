@@ -15,20 +15,22 @@ public static void main (String[] args) {
     int[] shifts = new int[26];
 
 
-    String[] ininput = new String[input.length()]; //DO NOT ALTER THIS, this will be the orgiginal!!!
-    String[] changeArr = ininput;
+    char[] ininput = new char[input.length()]; //DO NOT ALTER THIS, this will be the orgiginal!!!
+    char[] changeArr = ininput;
     //assign input stuff??
 
  
    for (int f = 0; f<input.length(); f++) {
-    ininput[f] = input.substring(f, f+1);
-    System.out.print(ininput[f]); // for testing, printing entire array
+   // ininput[f] = (char) input.substring(f, f+1);
+   ininput[f] = input.charAt(f);
+//ASSIGN TO ARRAY
+    //System.out.print(ininput[f]); // for testing, printing entire array
    }
 
    System.out.println("Your encrypted message was: " + input);
    
    for (int i = 0; i<input.length(); i++) {
-        if (65<= ininput)
+        if (65<= ininput[i]);
    }
 
 
