@@ -36,7 +36,7 @@ else {
 // use ~ for padding and shift normally
 char[] fourex = new char[start.length() + (4-(start.length()%4))];
 }
-
+//do most else same
 
 
 }
