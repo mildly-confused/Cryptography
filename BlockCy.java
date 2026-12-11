@@ -60,13 +60,9 @@ System.out.println(Arrays.toString(newly));
 //do most else same
 //DONE START HERE
 
-
-
-
-
 //DO DECRYPTION HERE
 System.out.println("Enter an encrypted message to convert it to plantext");
-String encry = input.next();
+String encry = input.nextLine();
 char[] inc = new char[encry.length()];
 for(int i = 0; i<encry.length(); i++) {
 inc[i] = encry.charAt(i);
