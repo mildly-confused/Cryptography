@@ -1,6 +1,7 @@
 package Cryptography;
 import java.util.Scanner;
 import java.util.Arrays;
+import java.io.File;
 
 public class BlockCy {
    
@@ -75,6 +76,11 @@ for(int f = 0; f< inc.length/4; f++)  {
     plain[((f*4)+1)] = inc[((f*4)+3)];
 }
 System.out.println(Arrays.toString(plain));
+
+//next: read the files and decrypt
+File file1 = new File("archive.enc");
+File file2 = new File("instructions.enc");
+Scanner scan = new Scanner("archive.enc");
 
 }
 }
