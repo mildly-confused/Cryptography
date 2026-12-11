@@ -28,7 +28,7 @@ for (int f=0; f<(start.length()/4); f++) {
     four[((f*4)+3)] = orig[((f*4)+1)];
 //System.out.print(Arrays.toString(four));
 }
-System.out.print(Arrays.toString(four)); //works well enough
+System.out.println(Arrays.toString(four)); //works well enough
 }
 
 
@@ -54,10 +54,31 @@ for(int f = 0; f< fourex.length/4; f++)  {
     newly[((f*4)+1)] = fourex[((f*4)+3)];
     newly[((f*4)+3)] = fourex[((f*4)+1)];
 }
-System.out.print(Arrays.toString(newly));
+System.out.println(Arrays.toString(newly));
 
 }
 //do most else same
+//DONE START HERE
+
+
+
+
+
+//DO DECRYPTION HERE
+System.out.println("Enter an encrypted message to convert it to plantext");
+String encry = input.next();
+char[] inc = new char[encry.length()];
+for(int i = 0; i<encry.length(); i++) {
+inc[i] = encry.charAt(i);
+} //assigned to array orig inc
+char[] plain = new char[inc.length];
+for(int f = 0; f< inc.length/4; f++)  {
+ plain[((f*4))] = inc[(f*4)];
+    plain[((f*4)+2)] = inc[(f*4)+2];
+    plain[((f*4)+3)] = inc[((f*4)+1)];
+    plain[((f*4)+1)] = inc[((f*4)+3)];
+}
+System.out.println(Arrays.toString(plain));
 
 }
 }
